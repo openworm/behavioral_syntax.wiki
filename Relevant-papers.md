@@ -5,6 +5,7 @@
 ##Sequence analysis and Pattern Matching:
 1. Combinatorial Pattern Matching directory: http://www.cs.ucr.edu/~stelo/cpm/ 
 2. Combinatorial Pattern Matching introduction: http://bix.ucsd.edu/bioalgorithms/presentations/Ch09_CombinatorialPatternMatching.pdf
+3. Minimum Redundancy Maximum Relevance: http://ranger.uta.edu/~chqding/papers/gene_select.pdf
 
 ##Context free grammars and the Sequitur algorithm:
 1. Context Free Grammars: https://people.cs.umass.edu/~mccallum/courses/inlp2007/lect5-cfg.pdf

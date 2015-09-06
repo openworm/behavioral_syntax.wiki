@@ -12,6 +12,7 @@
 2. Sequitur algorithm: http://www.jair.org/media/374/live-374-1630-jair.pdf
 3. Inferring structure from Sequences: http://www.cs.waikato.ac.nz/~ihw/papers/01IHW-Adaptivetextmining.pdf
 4. Inferring Sequential Structure: http://www.sequitur.info/Nevill-Manning.pdf
+5. Grammatical Inference: http://dl.acm.org/citation.cfm?id=1830440
 
 ##Classifiers:
 1. sentiment_classifiers: http://www.cs.cornell.edu/home/llee/papers/sentiment.pdf

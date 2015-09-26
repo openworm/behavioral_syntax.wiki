@@ -23,7 +23,7 @@
 
 ###D) Ngrams:
 1. This contains all the tools required for building n-gram models. 
-2. I think this will later be renamed to Markov Models when Hidden Markov Models are added.
+2. I think this will later be renamed to Markov Models when Hidden Markov Models are added. I think HMMs might be a good idea because the behavioral state, subspecies classification, and environment are in general what are unknown and what we wish to infer from locomotion behavior. 
 
 ###E) Utilities:
 1. This contains basic tools that are frequently used throughout the code base and they serve to avoid boilerplate code. 

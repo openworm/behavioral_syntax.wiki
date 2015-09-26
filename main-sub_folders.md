@@ -28,3 +28,8 @@
 ###E) Utilities:
 1. This contains basic tools that are frequently used throughout the code base and they serve to avoid boilerplate code. 
 2. Utilities, as it is, requires a lot of revision in my opinion. 
+
+###F) ipython_notebooks:
+1. This contains workbooks of independent data analysis ideas and the main work flow. So it serves two purposes.
+2. The main purpose is to show how the functions are meant to be used in practice.
+3. The second purpose is to discover un-used tools that may serve to discover new relationships in C. Elegans locomotion. Multidimensional Scaling is a small example of this. It may have been used by Andre Brown but it doesn't exist in his original code base.

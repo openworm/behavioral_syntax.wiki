@@ -3,7 +3,7 @@
 * math
 
 ##data analysis:
-* Pandas
+* pandas
 * statsmodels
 * sklearn
 * scipy

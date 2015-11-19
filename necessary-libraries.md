@@ -8,6 +8,8 @@
 * statsmodels
 * sklearn
 * scipy
+* stan
+* pymc3
 
 ##visualization:
 * matplotlib

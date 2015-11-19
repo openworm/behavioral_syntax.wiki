@@ -1,7 +1,16 @@
+##numerics:
 * numpy
+* math
+##data analysis:
 * Pandas
 * statsmodels
-* math
 * sklearn
 * scipy
--reportlab
+
+##visualization:
+* matplotlib
+* seaborn
+* bokeh
+
+##reporting:
+* reportlab

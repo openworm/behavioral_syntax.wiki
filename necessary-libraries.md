@@ -3,6 +3,7 @@
 * math
 
 ##data analysis:
+* h5py
 * pandas
 * statsmodels
 * sklearn

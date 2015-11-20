@@ -1,6 +1,5 @@
 ##numerics:
 * numpy
-* math
 
 ##data analysis:
 * h5py
